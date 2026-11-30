@@ -1,0 +1,5 @@
+name = "estate-test-site-dev"
+main = "src/index.ts"
+compatibility_date = "2026-11-27"
+account_id = "8c871b6107340ef451f814678a6876c5"
+workers_dev = true

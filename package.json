@@ -1,0 +1,11 @@
+{
+  "name": "estate-test-site",
+  "private": true,
+  "scripts": {
+    "dev": "source_sha=$(git rev-parse HEAD) && wrangler dev --var \"SOURCE_SHA:$source_sha\"",
+    "deploy": "source_sha=$(git rev-parse HEAD) && wrangler deploy --var \"SOURCE_SHA:$source_sha\""
+  },
+  "devDependencies": {
+    "wrangler": "4.169.1"
+  }
+}
