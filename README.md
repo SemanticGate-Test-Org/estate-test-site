@@ -1,5 +1,7 @@
 # estate-test-site
 
-The proof-site project of the fleet-owned test estate `estate:test` (SemanticGate packet 000762). Not a client. Synthetic content only: nothing secret, personal or copied from a real client may enter this public repository.
+`estate-test-site-dev` serves the public proof-site stamp for the SemanticGate test estate. `GET /stamp` returns `estate`, `project`, `tier`, and `source_sha` as JSON. The SHA identifies the Git commit used to build the Worker.
 
-The estate's declaration lives in `SemanticGate/test-tenant`. Seats author on session lanes off `dev`.
+Packet 000762 checkpoint K6 deploys the Worker with `npm run deploy`, which reads the SHA from the checked-out commit and passes it to Wrangler at build time.
+
+Run `npm ci` and `npm run dev` to serve the stamp locally.
