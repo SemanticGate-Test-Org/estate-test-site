@@ -3,3 +3,9 @@ main = "src/index.ts"
 compatibility_date = "2026-11-27"
 account_id = "8c871b6107340ef451f814678a6876c5"
 workers_dev = true
+
+[env.corner]
+name = "estate-test-site-corner"
+account_id = "01f6a5d6d44725db886ea1ece1dcd45b"
+workers_dev = false
+preview_urls = false
