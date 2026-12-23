@@ -7,3 +7,4 @@ This repository is a Worker service for the SemanticGate test estate: it answers
 `npm run deploy` deploys the Free default `estate-test-site-dev`. `npm run deploy -- --env corner` deploys `estate-test-site-corner` to the company account with workers.dev and preview URLs off. Packet 000762 checkpoint K6 runs the corner deploy, and K7 attaches the hostname.
 
 Run `npm ci` and `npm run dev` to serve the stamp locally.
+Stand proof r2324.
