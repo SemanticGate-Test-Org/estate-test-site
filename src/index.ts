@@ -2,6 +2,7 @@ interface Env {
   SOURCE_SHA: string;
 }
 
+// The one route answers the estate stamp; everything else is 404.
 export default {
   fetch(request: Request, env: Env): Response {
     if (request.method !== "GET" || new URL(request.url).pathname !== "/stamp") {
